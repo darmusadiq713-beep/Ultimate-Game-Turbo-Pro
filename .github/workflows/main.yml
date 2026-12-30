@@ -27,8 +27,7 @@ jobs:
           echo "APP_DIR=$dir" >> "$GITHUB_ENV"
 
       - name: Install packages
-        run: cd "$APP_DIR" && npm ci
-
+        run:  cd "$APP_DIR" && npm install
       - name: Generate Android project
         run: cd "$APP_DIR" && npx expo prebuild --platform android --no-install
 
